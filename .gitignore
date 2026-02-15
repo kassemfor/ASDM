@@ -31,3 +31,10 @@ coverage/
 *.xlsx
 *.xls
 create_modified_excel.*
+
+# Course Materials / Documents (Excluded as per user request)
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.ppt
